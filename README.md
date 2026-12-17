@@ -5,3 +5,4 @@
 5. Decision Tree Training, Entropy and Information Gain
 6. KNN(K Nearest Neighbours)
 7. K-Means Clustering
+8. Data Normalisation
